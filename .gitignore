@@ -1,0 +1,4 @@
+build/
+*.o
+*.out
+day01/hello
